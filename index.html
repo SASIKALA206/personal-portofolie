@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-ua-compatable" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal portfolie wedsite </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/cafd6a5026.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <div id="header">
+        <div class=" container">
+            <nav>
+                <img src="sasilogo.png" class="sasilogo">
+                <ul id="sidemenu">
+                    <li><a herf="#">Home</a></li>   
+                    <li><a herf="#">About</a></li>   
+                     <li><a herf="#">Services</a></li>   
+                    <li><a herf="#">Portfolie</a></li>   
+                    <li><a herf="#">Contact</a></li> 
+                     <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmanu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Web developer</p>
+                <h1>Hi,I'm <span>Sasikala<span><br>from Hosur</h1>
+            </div>
+        </div>
+    </div>
+ <!-------------about---------->
+    <div id="content">
+      <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="sasi2p.jpg">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub title"> About me</h1> 
+                <p> I am a web developer</p>
+                
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('Skills')">Skills </p>
+                    <p class="tab-links"onclick="opentab('Experience')"> Experience</p>
+                    <p class="tab-links"onclick="opentab('Education')">Education</p>  
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span> Web developer</span><br>html,css,js,react</li>
+                        <li><span> App  developer</span><br>developer</li>
+                        <li><span> Frondend developer</span><br>html,css</li>
+                        
+                    </ul>
+                </div>
+                <div class="tab-contents"id="Experience">
+                    <ul>
+                        <li><span> Intern at dynaspede</span><br>2024</li>
+                        <li><span> Intern at codealpha</span><br>2024</li>
+                        <li><span> intern at vault of codes</span><br>2024</li>
+                        
+                    </ul>
+                </div>
+                <div class="tab-contents"id="Education">
+                    <ul>
+                        <li><span> BE ECE ACE</span><br>2022-2026</li>
+                        <li><span> HCS SCHOOL</span><br>2021-2022</li>
+                        <li><span> SSLC</span><br>2019-2020</li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>>
+<!--------------------services---->
+<div id="serivces">
+    <div class="container">
+        <h1 class="sub title"> My services</h1> 
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2> Web developer</h2>
+                    <p>Intern at Dynaspede</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2> App developer</h2>
+                    <p>Intern at codealpha</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-apple-whole"></i>
+                    <h2> Front end developer</h2>
+                    <p>Intern at vault of codes</p>
+                    <a href="#">Learn more</a>
+                </div>
+
+            </div>
+
+    </div>
+</div>
+<!-------------------portfolie------------------>
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub title"> My work</h1> 
+        <div class="work-list">
+            <div class="work">
+                <img src="photo1.jpg">
+                <div class="layer">
+                    <h3>social media app</h3>
+                    <p> the app content  ore values</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="photo2.jpg">
+                <div class="layer">
+                    <h3>resume builder</h3>
+                    <p> the app content  ore values</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+                
+            </div>
+            <div class="work">
+                <img src="photo3.jpg">
+                <div class="layer">
+                    <h3>social media app</h3>
+                    <p> the app content  ore values</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+
+    </div>
+</div>
+<!---------------------contact----------------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub titles">Contact me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>contact@example.com</p>
+                <p><i class="fa-solid fa-phone-volume"></i>9585144921</p>
+                <div class="social icons">
+                <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://twitter.com"><i class="fa-brands fa-twitter-square"></i></a>
+                <a href="https://instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <a href="my.cv.pdf" download class="btn btn2">Download cv</a>
+        </div>
+        <div class="contact-right">
+            <form>
+                <input type="text" name="Name" placeholder="Yoer name" required>
+                <input type="email" name="email" placeholder="Your email" required>
+                <textarea name="Message" rows="6" placeholder="your message"></textarea>
+                <button type="submit" class="btn btn2"> Submit</button>
+            </form>
+        </div>
+    <div>
+        <div class="copyright">
+            <p>copyright sasikala<i class="fa-solid fa-heart"></i></p>
+        </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<script>
+        
+        var tablinks= document.getElementsByClassName("tab-links");
+        var tabcontents=document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tabs");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementByID(tabname).classlist.add("active-tab");
+        }
+</script>
+
